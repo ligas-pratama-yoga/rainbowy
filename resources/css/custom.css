@@ -1,0 +1,116 @@
+/* Base Neo-Brutalism Utilities (inspired by neobrutalism.dev) */
+body {
+    background-color: #fffdf5;
+    background-image: radial-gradient(#00000018 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: #000000;
+}
+
+.nb-border {
+    border: 2.5px solid #000000;
+}
+
+.nb-border-3 {
+    border: 3px solid #000000;
+}
+
+.nb-shadow {
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.nb-shadow-lg {
+    box-shadow: 6px 6px 0px #000000;
+}
+
+.nb-shadow-sm {
+    box-shadow: 2px 2px 0px #000000;
+}
+
+/* Tactile Neo-Brutalist Button */
+.nb-btn {
+    border: 2.5px solid #000000;
+    box-shadow: 4px 4px 0px #000000;
+    transition:
+        transform 120ms ease,
+        box-shadow 120ms ease,
+        background-color 120ms ease;
+}
+
+.nb-btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #000000;
+}
+
+.nb-btn:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px #000000;
+}
+
+/* Card hover lift */
+.nb-card {
+    border: 2.5px solid #000000;
+    box-shadow: 4px 4px 0px #000000;
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease;
+}
+
+.nb-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #000000;
+}
+
+/* Active nav indicator */
+.nav-link-active {
+    background-color: #ff85c0 !important;
+    color: #000000 !important;
+    box-shadow: 2px 2px 0px #000000;
+}
+
+.mobile-nav-active {
+    background-color: #ff85c0 !important;
+    transform: translateY(-2px);
+    box-shadow: 2px 2px 0px #000000;
+}
+
+/* Rainbow stripe accent bar */
+.rainbow-bar {
+    background: linear-gradient(
+        90deg,
+        #ff6b6b 0%,
+        #ffad60 20%,
+        #ffe45e 40%,
+        #7bf1a8 60%,
+        #7bdff2 80%,
+        #ff85c0 100%
+    );
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #fffdf5;
+    border-left: 2px solid #000;
+}
+::-webkit-scrollbar-thumb {
+    background: #ff85c0;
+    border: 2px solid #000;
+}
+
+/* Toast animation */
+@keyframes slideInUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.toast-enter {
+    animation: slideInUp 0.2s ease-out forwards;
+}
